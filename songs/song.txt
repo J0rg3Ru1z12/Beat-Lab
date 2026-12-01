@@ -8,6 +8,7 @@ volume: kick 38%
 volume: bass 62%
 volume: pad 46%
 volume: lead 59%
+sound: knock = sounds/knock.wav
 volume: knock 32%
 
 ## intro
