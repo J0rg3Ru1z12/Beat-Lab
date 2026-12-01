@@ -5,3 +5,4 @@
 first-light.txt
 gull-island-run.txt
 song.txt
+paper-sky.txt
