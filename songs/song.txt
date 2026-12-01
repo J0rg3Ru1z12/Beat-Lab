@@ -8,6 +8,7 @@ volume: kick 38%
 volume: bass 62%
 volume: pad 46%
 volume: lead 59%
+volume: knock 32%
 
 ## intro
 pad:     E3+B3 - - - | - - - - | G3+D4 - - - | - - - -
@@ -21,6 +22,7 @@ bass:    E2 - - - | . . B2 - | G2 - - - | . . D3 -
 kick:    x . . . | . . . . | . . x . | . . . .
 hat:     . . x . | . . . x | . . x . | . . . x
 lead:    . . . . | B3 - E4 - | D4 - - - | . . B3 -
+knock:   . . . . | x . . . | . . . . | x . . .
 
 ## verse-b
 pad:     D3+A3 - - - | . . D3+A3 - | A2+E3+B3 - - - | - - - -
@@ -49,6 +51,7 @@ bass:    A2 - - - | - - . . | C3 - - - | - - . .
 kick:    x . . . | . . . . | . . . . | . . . .
 hat:     . . . . | . . . x | . . . . | . . . .
 lead:    . . E4 G4 | A4 - - G4 | E4 - D4 E4 | G4 - - -
+knock:   . . . . | . . . . | . . . . | . E4 G4 C5
 
 ## build
 pad:     G2+D3+B3 - - - | - - - - | D3+A3 - - - | . . . .
