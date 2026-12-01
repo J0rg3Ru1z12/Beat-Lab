@@ -1,0 +1,61 @@
+<!--
+  Paper Sky: a grunge song in the album's Nirvana vibe.
+  Quiet verses, loud choruses: the verse is a soft pluck pattern with
+  almost no drums, and the chorus hits with power chords on the pad,
+  driving bass and loud snare.
+-->
+# Paper Sky
+by: Kevin Corpus Hernandez
+tempo: 112
+steps: 16
+volume: hat 35%
+volume: pluck 70%
+volume: pad 60%
+
+## intro
+pluck:   E3 . B3 . | E4 . B3 . | C3 . G3 . | C4 . G3 .
+bass:    E2 - - - | - - - - | C2 - - - | - - - -
+
+## verse
+pluck:   E3 . B3 . | E4 . B3 . | C3 . G3 . | C4 . G3 .
+bass:    E2 - - - | - - E2 . | C2 - - - | - - C2 .
+kick:    x . . . | . . . . | x . . . | . . . .
+hat:     . . x . | . . x . | . . x . | . . x .
+lead:    . . . . | B3 - - . | . . . . | G3 - E3 .
+
+## pre-chorus
+pluck:   A2 . E3 . | A3 . E3 . | D3 . A3 . | D4 . A3 .
+bass:    A1 . A1 . | A1 . A1 . | D2 . D2 . | D2 . D2 .
+kick:    x . . . | x . . . | x . . . | x . x .
+snare:   . . . . | x . . . | . . . . | x . x x
+hat:     x . x . | x . x . | x . x . | x . x .
+
+## chorus
+pad:     E3+B3+E4 - - - | - - - - | G3+D4+G4 - - - | - - - -
+bass:    E2 . E2 . | E2 . E2 . | G2 . G2 . | G2 . G2 .
+kick:    X . . . | . . X . | X . . . | . . X .
+snare:   . . . . | X . . . | . . . . | X . . .
+hat:     x x x x | x x x x | x x x x | x x x x
+lead:    E4 - - - | G4 - - E4 | D4 - - - | B3 - - -
+
+## chorus-turn
+pad:     A3+E4+A4 - - - | - - - - | C3+G3+C4 - - - | - - - -
+bass:    A1 . A1 . | A1 . A1 . | C2 . C2 . | C2 . C2 .
+kick:    X . . . | . . X . | X . . . | . . X .
+snare:   . . . . | X . . . | . . . . | X . X X
+hat:     x x x x | x x x x | x x x x | x x x x
+lead:    E4 - - - | A4 - - G4 | E4 - - - | - - - -
+
+## bridge
+pad:     C3+G3+C4 - - - | - - - - | D3+A3+D4 - - - | - - - -
+bass:    C2 - - - | - - - - | D2 - - - | - - - -
+kick:    x . . . | . . . . | x . . . | . . . .
+lead:    G4 - - - | - - - - | A4 - - - | - - - -
+
+## outro
+pluck:   E3 . B3 . | E4 . B3 . | E3 . . . | . . . .
+bass:    E2 - - - | - - - - | - - - - | - - - -
+pad:     E3+B3+E4 - - - | - - - - | - - - - | - - - -
+kick:    X . . . | . . . . | . . . . | . . . .
+
+play: intro x2, verse x2, pre-chorus, chorus, chorus-turn, verse x2, pre-chorus, chorus, chorus-turn, bridge x2, chorus x2, chorus-turn, outro
