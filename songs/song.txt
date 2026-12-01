@@ -1,64 +1,67 @@
-# static in my head
+# rain on the windowsill
 by: Jorge Ruiz
-tempo: 92
+tempo: 84
 steps: 16
-volume: hat 18%
-volume: kick 55%
-volume: bass 75%
-volume: lead 65%
+swing: 20%
+volume: hat 16%
+volume: kick 38%
+volume: bass 62%
+volume: pad 46%
+volume: lead 59%
 
 ## intro
-pad:     A3+C4+E4 - - - | - - - - | F3+A3+C4 - - - | - - - -
-bass:    A2 - - - | - - - - | F2 - - - | - - - -
-hat:     . . . . | . . . . | . . . . | . . . .
+pad:     E3+B3 - - - | - - - - | G3+D4 - - - | - - - -
+bass:    . . . . | . . B2 - | G2 - - - | - - - -
+hat:     . . . . | . . . . | . . . . | . . . x
+lead:    . . B3 - | E4 - - - | . . D4 - | B3 - - -
 
 ## verse-a
-pad:     A3+C4+E4 - - - | - - - - | F3+A3+C4 - - - | - - - -
-bass:    A2 . . . | A2 . . . | F2 . . . | F2 . . .
-kick:    x . . . | . . . . | x . . . | . . . .
-hat:     . . x . | . . . . | . . x . | . . . .
-lead:    . . . . | . . . . | . . . . | . . . .
+pad:     E3+B3 - - - | . . E3+B3 - | G3+D4 - - - | - - - -
+bass:    E2 - - - | . . B2 - | G2 - - - | . . D3 -
+kick:    x . . . | . . . . | . . x . | . . . .
+hat:     . . x . | . . . x | . . x . | . . . x
+lead:    . . . . | B3 - E4 - | D4 - - - | . . B3 -
 
 ## verse-b
-pad:     C3+E3+G3 - - - | - - - - | G3+B3+D4 - - - | - - - -
-bass:    C2 . . . | C2 . . . | G2 . . . | G2 . . .
-kick:    x . . . | . . . . | x . . . | . . . .
-hat:     . . x . | . . . . | . . x . | . . . .
-lead:    . . . . | . . . . | . . . . | . . . .
+pad:     D3+A3 - - - | . . D3+A3 - | A2+E3+B3 - - - | - - - -
+bass:    F#2 - - - | . . A2 - | A2 - - - | . . B2 -
+kick:    x . . . | . . . . | . . x . | . . . .
+hat:     . . x . | . . . x | . . x . | . x . .
+lead:    A3 - - - | . . D4 - | B3 - - - | A3 - . .
 
 ## chorus-a
-pad:     A3+C4+E4 - - - | - - - - | F3+A3+C4 - - - | - - - -
-bass:    A2 - - - | A2 - - - | F2 - - - | F2 - - -
-kick:    X . . . | . . x . | X . . . | . . x .
-hat:     x . x . | x . x . | x . x . | x . x .
-lead:    E4 - G4 - | A4 - - G4 | C5 - A4 - | G4 - E4 - 
+pad:     C3+G3+D4 - - - | - - - - | G2+D3+B3 - - - | . . G3+D4 -
+bass:    C2 - - - | . . G2 - | G2 - - - | D2 - - -
+kick:    x . . . | . . x . | x . . . | . . . .
+hat:     x . x . | . . x x | x . x . | . . x .
+lead:    . . G4 - | E4 - - D4 | B3 - - - | . . D4 -
 
 ## chorus-b
-pad:     C3+E3+G3 - - - | - - - - | G3+B3+D4 - - - | - - - -
-bass:    C2 - - - | C2 - - - | G2 - - - | G2 - - -
-kick:    X . . . | . . x . | X . . . | . . x .
-hat:     x . x . | x . x . | x . x . | x . x .
-lead:    G4 - E4 - | C5 - - B4 | D5 - B4 - | G4 - E4 -
+pad:     D3+A3+E4 - - - | - - - - | E3+B3 - - - | - - - -
+bass:    D2 - - - | A2 - - - | E2 - - - | . . B2 -
+kick:    x . . . | . . x . | x . . . | . . . .
+hat:     x . x . | . . x x | x . x . | . . . x
+lead:    F#4 - - A4 | . . F#4 - | E4 - - - | - - . .
 
 ## bridge
-pad:     D3+F3+A3 - - - | - - - - | E3+G3+B3 - - - | - - - -
-bass:    D2 - - - | - - - - | E2 - - - | - - - -
-kick:    x . . . | . . . . | x . . . | . . . .
-lead:    A3 - - - | - - - - | B3 - - - | - - - -
-hat:     . . . . | . . . . | . . . . | . . . .
+pad:     A2+E3+B3 - - - | - - - - | C3+G3+D4 - - - | - - - -
+bass:    A2 - - - | - - . . | C3 - - - | - - . .
+kick:    x . . . | . . . . | . . . . | . . . .
+hat:     . . . . | . . . x | . . . . | . . . .
+lead:    . . E4 G4 | A4 - - G4 | E4 - D4 E4 | G4 - - -
 
 ## build
-pad:     F3+A3+C4 - - - | - - - - | G3+B3+D4 - - - | - - - -
-bass:    F2 . . . | F2 . . . | G2 . . . | G2 . . .
-kick:    x . . . | . . x . | x . . . | . . x .
-hat:     . . x . | . . x . | . . x . | . . x .
-lead:    C4 - - - | E4 - - - | G4 - - - | B4 - - -
+pad:     G2+D3+B3 - - - | - - - - | D3+A3 - - - | . . . .
+bass:    G2 - - - | . . B2 - | D3 - - - | . . . .
+kick:    x . . . | . . . . | x . . . | . . . .
+hat:     . . x . | . . x x | x . . . | . . . .
+lead:    B4 - A4 G4 | A4 - B4 D5 | C5 B4 A4 - | . . . .
 
 ## outro
-pad:     A3+C4+E4 - - - | - - - - | - - - - | - - - -
-bass:    A2 - - - | - - - - | - - - - | - - - -
-lead:    A4 - - - | - - - - | - - - - | - - - -
-kick:    X . . . | . . . . | . . . . | . . . .
+pad:     E3+B3 - - - | - - - - | E3+G3+B3 - - - | - - - -
+bass:    E2 - - - | - - - - | . . . . | . . . .
+kick:    . . . . | . . . . | . . . . | . . . .
 hat:     . . . . | . . . . | . . . . | . . . .
+lead:    . . B3 - | E4 - - - | . . G3 - | E3 - - -
 
 play: intro x2, verse-a x2, verse-b x2, chorus-a, chorus-b, verse-a, verse-b, chorus-a, chorus-b, bridge x2, build, chorus-a x2, chorus-b x2, outro
