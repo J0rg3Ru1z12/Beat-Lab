@@ -12,5 +12,5 @@
 title: Nirvi
 by: Jorge Ruiz, Jocelyn Huerta, Kevin Corpus
 theme: black
-cover: images/SmileFace.png
+cover: images/SmileFace.jpg
 about: these are some songs we made that have a similar feel to that of Nirvana
