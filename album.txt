@@ -9,8 +9,8 @@
     about: ...                  liner notes. Add more about: lines for
                                 more paragraphs.
 -->
-title: Songs from Gull Island
-by: CS 1101
-theme: midnight
-about: Two sample songs that show what Beat Lab can do. Press play, then click Edit to see how each part is built.
-about: Your team will replace them with songs of your own.
+title: Nirvi
+by: Jorge Ruiz, Jocelyn Huerta, Kevin Corpus
+theme: black
+cover: images/SmileFace.png
+about: these are some songs we made that have a similar feel to that of Nirvana
